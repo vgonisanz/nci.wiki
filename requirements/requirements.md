@@ -7,7 +7,8 @@ Requeriments to create easily text-based user interfaces.
 * REQ-GEN-0000X: Every feature shall be specifier in a requirement.
 * REQ-GEN-0000X: GMock will test all features covered with these requirements.
 * REQ-GEN-0000X: All classes will be inside ncwm namespace.
-* REQ-GEN-0000X: The whole library shall be exception free. Raise them is not allowed. If something is detected as bad value or exist a rending problem, a warning shall be display.
+* REQ-GEN-0000X: The whole library shall be exception free. Raise them is not allowed. If something is detected as bad value or exist a rending problem, a warning should be display.
+* REQ-GEN-0000X: The library should use a best effort policy. Correct display is not guaranteed if not enough space is given or coordinates are incorrect. 
 * REQ-GEN-0000X: The library shall support 256 colors.
 * REQ-GEN-0000X: The library shall use terminal font.
 * REQ-GEN-0000X: The library shall support Unicode Characters.
