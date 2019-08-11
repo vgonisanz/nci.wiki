@@ -1,15 +1,15 @@
-# NCWM
+# nci
 
-Requeriments to create easily text-based user interfaces.
+Requirements to create easily text-based user interfaces.
 
 # General requirements
 
 * REQ-GEN-0000X: Every feature shall be specifier in a requirement.
 * REQ-GEN-0000X: GMock will test all features covered with these requirements.
-* REQ-GEN-0000X: All classes will be inside ncwm namespace.
+* REQ-GEN-0000X: All classes will be nci namespace.
 * REQ-GEN-0000X: The whole library shall be exception free. Raise them is not allowed. If something is detected as bad value or exist a rending problem, a warning should be display.
-* REQ-GEN-0000X: The library should use a best effort policy. Correct display is not guaranteed if not enough space is given or coordinates are incorrect. 
-* REQ-GEN-0000X: The library shall support 256 colors.
+* REQ-GEN-0000X: The library should use a best effort policy. Correct display is not guaranteed if not enough space is given or coordinates are incorrect.
+* REQ-GEN-0000X: The library shall support 256 colours.
 * REQ-GEN-0000X: The library shall use terminal font.
 * REQ-GEN-0000X: The library shall support Unicode Characters.
 * REQ-GEN-0000X: The system of reference is x = column number, y = row number. The 0 is in the left in columns case and top in the row case.
@@ -34,22 +34,24 @@ Requeriments to create easily text-based user interfaces.
 * REQ-FRM-0000X: Any Frame shall overrides virtual functions to be drawn. Any special behaviour will be implemented on private functions.
 * REQ-FRM-0000X: Any Frame shall contain a map with keybinding to execute an actions for each registered key.
 * REQ-FRM-0000X: Any Frame object shall manage static part of the window.
-* REQ-FRM-0000X: Any Frame text shall have an alignment option.
-* REQ-FRM-0000X: Any Frame text shall have a padding value for Top, Left, Right and Down.
-* REQ-FRM-0000X:
+* REQ-FRM-0000X: Any Frame shall draw its border if an option is True.
 * REQ-FRM-0000X: Any Element drawable with a custom behaviour shall hierarchy from another Frame class.
 * REQ-FRM-0000X: Class VirtualFrame shall be the parent of all Frame classes.
 * REQ-FRM-0000X: Class VirtualFrame shall determine its position with a struct Point2D and a struct Size2D.
 * REQ-FRM-0000X: Class VirtualFrame shall contain a draw method to draw properly the element according its coordinates.
 
-# Text
+# Text Frames
 
-* REQ-TXT-0000X: A text frame shall not have border.
+* REQ-TXT-0000X: Any TextFrame shall have an alignment option.
+* REQ-TXT-0000X: Any TextFrame shall have a padding value for Top, Left, Right and Down.
+* REQ-TXT-0000X: A TextFrame shall not have border.
+* REQ-TXT-0000X: A text shall has an option to be editable or not.
 * REQ-TXT-0000X: A text shall be display at the moment or with a delayed effect.
 
 # Button
 
-* REQ-BTN-0000X: A button frame shall be selectable, triggering an action.
+* REQ-BTN-0000X: A Radio button frame shall be selectable
+* REQ-BTN-0000X: A button frame shall trigger an action when pushed.
 
 # Radio Button
 
@@ -87,3 +89,4 @@ Requeriments to create easily text-based user interfaces.
 # Other
 
 * REQ-GEN-0000X: (TBD) A DynamicFrame object shall manage movable, resizable window.
+* REQ-GEN-0000X: (TBD) Thread helper to create parallel task for use in samples / help users.
