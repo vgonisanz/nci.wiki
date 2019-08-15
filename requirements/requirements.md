@@ -69,7 +69,7 @@ Requirements to create easily text-based user interfaces.
 
 * REQ-PUP-0000X: A popup shall appear always in the highest position in the manager stack.
 * REQ-PUP-0000X: A popup shall draw a box to limit it.
-* REQ-PUP-0000X: A popup shall be drawn in the center of the main screen.
+* REQ-PUP-0000X: A popup shall be drawn in the centre of the main screen.
 * REQ-PUP-0000X: A popup shall be destroy when lost focus, and focus cannot change to other frame.
 * REQ-PUP-0000X: A popup shall provide a way to exit, and select a button if required.
 * REQ-PUP-0000X: Popup default exit key will be q.
@@ -77,6 +77,7 @@ Requirements to create easily text-based user interfaces.
 * REQ-PUP-0000X: A raw popup shall contain no buttons.
 * REQ-PUP-0000X: A warning popup shall contain only OK button.
 * REQ-PUP-0000X: A error popup shall contain OK button and cancel button.
+* REQ-PUP-0000X: A help popup shall toggle using h keybinding by default in each VirtualFrame with keybinding assignment.
 
 # Book
 
