@@ -4,7 +4,7 @@ The library base the references in two axis called X and Y, where X is the colum
 in the left/top. NCurses use a different notation so it is important to not to confuse when you are designing
 your app.
 
-![Axis](images/nci_axis.png)
+[[images/nci_axis.png|Axis]]
 
 ## Requirements
 
