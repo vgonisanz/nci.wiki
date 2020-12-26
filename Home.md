@@ -10,6 +10,5 @@ behavior. Each section have a full description of each type of widget and
 the requirements used to desing and develop them.
 
 * General: [this section](general) have the main description of the library.
-* Inputs: [this section]() have the shortcuts and the user input description.
-* [this section]()
-* Requirements: Take a look to [project design requirements](requirements/requirements).
+* Inputs: [this section](inputs) have the shortcuts and the user input description.
+* Widgets: [this section](sidgets) have all groups of widgets to see the behavior and status.
