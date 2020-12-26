@@ -7,15 +7,15 @@ the keys to use the widget.
 
 These are the most common shortcuts:
 
-- Refresh: r
-- Open this help: h
-- Close dialog: Esc / q
-- Next: j / Space
-- Previous: k / Shift + Space
-- Open/Close: o / Enter
-- Edit: e
+- Refresh: `r`
+- Open this help: `h`
+- Close dialog: `Esc` / `q`
+- Next: `j` / `Space`
+- Previous: `k` / `Shift + Space`
+- Open/Close: `o` / `Enter`
+- Edit: `e`
 
 ## Ideas or possible shortcuts to develop
 
-- Focus next: n
-- Focus previous: p
+- Focus next: `n`
+- Focus previous: `p`
