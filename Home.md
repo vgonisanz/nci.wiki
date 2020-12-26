@@ -14,4 +14,4 @@ but NCI provide some helpers to give library users all they need to create scene
 
 * General: [this section](general) have the main description of the library.
 * Inputs: [this section](inputs) have the shortcuts and the user input description.
-* Widgets: [this section](sidgets) have all groups of widgets to see the behavior and status.
+* Widgets: [this section](widgets) have all groups of widgets to see the behavior and status.
